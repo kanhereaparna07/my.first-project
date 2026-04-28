@@ -1,2 +1,3 @@
 # my.first-project
-Just getting started
+Live Demo: https://kanhereaparna07.github.io/my.first-project/
+Tech Used: HTML, CSS, JavaScript
